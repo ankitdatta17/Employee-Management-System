@@ -1,0 +1,36 @@
+/* We are using Tailwind CSS for styling, which is included via CDN in the HTML. */
+/* You can add custom styles here if needed. */
+
+#chat-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+#chat-box::-webkit-scrollbar-track {
+    background: #1a202c; /* bg-gray-900 */
+}
+
+#chat-box::-webkit-scrollbar-thumb {
+    background-color: #ffffff; /* bg-gray-700 */
+    border-radius: 4px;
+}
+
+.user-message {
+    text-align: right;
+    margin-left: auto;
+    background-color: #4a5568; /* bg-blue-700 */
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    max-width: 80%;
+    margin-bottom: 0.5rem;
+}
+
+.ai-message {
+    text-align: left;
+    background-color: #4a5568; /* bg-gray-600 */
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    max-width: 80%;
+    margin-bottom: 0.5rem;
+}
